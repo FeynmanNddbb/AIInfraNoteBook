@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.claude
+.astro/
+.env
+.env.*
+*.log
+public/pagefind/
+image-cards/
+docs/interview/面试宝典
