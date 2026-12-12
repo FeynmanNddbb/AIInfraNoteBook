@@ -1,0 +1,44 @@
+# Python environments and generated files
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local datasets and training outputs
+/data/
+/checkpoints/
+/runs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# CUDA build outputs
+*.o
+*.obj
+*.cubin
+*.fatbin
+
+# JavaScript build outputs
+node_modules/
+dist/
+.astro/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
